@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.png
+*.jpg
+SKU_JOJO_1225_color
+SKU_JOJO_tst
+hf_models
+nohup.out
+.gradio/certificate.pem
+best_dino_v2.pth
